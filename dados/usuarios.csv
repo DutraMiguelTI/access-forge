@@ -1,5 +1,5 @@
 usuario,nome_completo,grupos
-teste.ana,Ana Souza,ti
-teste.bruno,Bruno Lima,rh
-teste.carla,Carla Dias,ti;gerente
-teste.diego,Diego Rocha,gerente
+teste_ana,Ana Souza,ti
+teste_bruno,Bruno Lima,rh
+teste_carla,Carla Dias,ti;gerente
+teste_diego,Diego Rocha,gerente
